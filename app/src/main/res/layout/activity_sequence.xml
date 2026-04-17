@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_color"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvSeqScore"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="LEVEL: 1"
+        android:textColor="@color/white"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginBottom="40dp"
+        android:columnCount="2"
+        android:rowCount="2"
+        app:layout_constraintTop_toBottomOf="@id/tvSeqScore"
+        app:layout_constraintBottom_toTopOf="@id/btnStartSeq">
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/btnRed"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="12dp"
+            app:cardBackgroundColor="#E57373"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="8dp" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/btnBlue"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="12dp"
+            app:cardBackgroundColor="#64B5F6"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="8dp" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/btnGreen"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="12dp"
+            app:cardBackgroundColor="#81C784"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="8dp" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/btnYellow"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_columnWeight="1"
+            android:layout_rowWeight="1"
+            android:layout_margin="12dp"
+            app:cardBackgroundColor="#FFF176"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="8dp" />
+    </GridLayout>
+
+    <Button
+        android:id="@+id/btnStartSeq"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="WATCH CAREFULLY"
+        android:backgroundTint="@color/teal_700"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:cornerRadius="12dp"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

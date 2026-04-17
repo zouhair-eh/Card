@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Memory Master</string>
+    <string name="label_time">TIME</string>
+    <string name="label_moves">MOVES</string>
+    <string name="label_best">BEST</string>
+    <string name="btn_restart">RESTART GAME</string>
+    <string name="default_time">00:00</string>
+    <string name="default_zero">0</string>
+    <string name="default_best">--</string>
+    <string name="congrats">🎉 Congratulations!</string>
+    <string name="new_record">New Record! Time: %s, Moves: %d</string>
+    <string name="you_win">You finished in %s with %d moves.</string>
+</resources>

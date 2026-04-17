@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Outer Glow/Ring -->
+    <path
+        android:pathData="M100,20 A80,80 0 1,1 99.9,20"
+        android:strokeWidth="4"
+        android:strokeColor="#33FFFFFF"/>
+
+    <!-- Brain/Game Icon stylized -->
+    <path
+        android:fillColor="#00D2FF"
+        android:pathData="M100,50c-27.6,0-50,22.4-50,50s22.4,50,50,50s50-22.4,50-50S127.6,50,100,50z M100,135c-19.3,0-35-15.7-35-35s15.7-35,35-35s35,15.7,35,35S119.3,135,100,135z"/>
+
+    <path
+        android:fillColor="#FF0080"
+        android:pathData="M115,85h-30v30h30V85z M105,105h-10v-10h10V105z"/>
+
+    <!-- Modern Accents -->
+    <path
+        android:fillColor="#00F260"
+        android:pathData="M100,75l5,10h-10z"/>
+</vector>
